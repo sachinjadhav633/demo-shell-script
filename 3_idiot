@@ -1,0 +1,7 @@
+#!/bin/bash
+
+hero= "rancho"
+villain = "virus"
+
+echo "3 idiot hero is $hero"
+echo "3 idiot villain is $villain"
